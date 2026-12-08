@@ -1,0 +1,19 @@
+layers:
+- name: A_state_frames
+  sample_n: 12
+  confirmed_errors: 0
+- name: A_landmark_points
+  sample_n: 20
+  confirmed_errors: 1
+- name: B_events
+  sample_n: 5
+  confirmed_errors: 0
+permission_ok: true
+reference_ok: false
+guideline_ok: true
+coverage_ok: false
+review_complete: false
+notes:
+- Tự kiểm trạng thái, cấu trúc và độ thấy được trên mẫu clip/anchor tổng hợp. Chưa
+  đo sai số tọa độ.
+- Không đưa điểm ảnh LaPa chưa duyệt vào mẫu kiểm. Chưa có bản overlap độc lập.

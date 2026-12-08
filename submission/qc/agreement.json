@@ -1,0 +1,10 @@
+{
+  "status": "unavailable",
+  "overlap_clip": "g03-c1",
+  "expected_independent_exports": 2,
+  "received_independent_exports": 0,
+  "state_agreement": null,
+  "landmark_agreement": null,
+  "event_agreement": null,
+  "reason": "Chưa có bản gán độc lập đuôi -r2 và chưa phân xử bất đồng."
+}
